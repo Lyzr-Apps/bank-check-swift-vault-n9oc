@@ -1,0 +1,18 @@
+{
+  "agent_name": "Document Authenticity Agent",
+  "agent_id": "699a063af6d0f69291ed8dfd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "has_file_output": true,
+  "response_schema": {
+    "verdict": "string - Authentic/Suspicious/Forged",
+    "confidence_score": "number - 0 to 100",
+    "recommendation": "string - Proceed/Review Manually/Reject",
+    "document_type": "string",
+    "document_name": "string",
+    "summary": "string",
+    "categories": "array of {name, status, severity, findings}",
+    "flagged_anomalies": "array of {title, severity, description, category}"
+  }
+}

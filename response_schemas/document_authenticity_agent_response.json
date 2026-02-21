@@ -1,0 +1,64 @@
+{
+  "agent_name": "Document Authenticity Agent",
+  "agent_id": "699a063af6d0f69291ed8dfd",
+  "description": "Performs comprehensive AI-based authenticity inspection on uploaded banking documents. Analyzes structural integrity, formatting consistency, font uniformity, metadata coherence, text/content legitimacy, tamper indicators, AI-generation markers, and cross-references standard document patterns for the banking industry.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "verdict": "string",
+    "confidence_score": "number",
+    "recommendation": "string",
+    "document_type": "string",
+    "document_name": "string",
+    "summary": "string",
+    "categories": [
+      {
+        "name": "string",
+        "status": "string",
+        "severity": "string",
+        "findings": "string"
+      }
+    ],
+    "flagged_anomalies": [
+      {
+        "title": "string",
+        "severity": "string",
+        "description": "string",
+        "category": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "verdict": "Authentication verdict: Authentic, Suspicious, or Forged",
+    "confidence_score": 0,
+    "recommendation": "Action recommendation: Proceed, Review Manually, or Reject",
+    "document_type": "Type of document analyzed",
+    "document_name": "Name of the uploaded document",
+    "summary": "Brief overall summary of the verification",
+    "categories": [
+      {
+        "name": "Category name",
+        "status": "Pass, Warning, or Fail",
+        "severity": "Low, Medium, or High",
+        "findings": "Detailed findings for this category"
+      }
+    ],
+    "flagged_anomalies": [
+      {
+        "title": "Anomaly title",
+        "severity": "Low, Medium, or High",
+        "description": "Detailed description of the anomaly",
+        "category": "Which inspection category this falls under"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

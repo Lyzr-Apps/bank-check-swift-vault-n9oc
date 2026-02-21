@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "document_authenticity_agent": {
+      "agent_id": "699a063af6d0f69291ed8dfd",
+      "name": "Document Authenticity Agent",
+      "has_file_output": true,
+      "has_voice": false,
+      "has_image_output": false
+    }
+  }
+}
